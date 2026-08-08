@@ -1,0 +1,11 @@
+{
+  "id": "draw_transversal_angles",
+  "name": "灵感卡：标注同旁内角",
+  "costEnergy": 2,
+  "ggbCommands": [
+    "a1 = Angle(E, G, H)",
+    "a2 = Angle(F, H, G)",
+    "SetColor(a1, 139, 92, 246)",
+    "SetColor(a2, 250, 204, 21)"
+  ]
+}

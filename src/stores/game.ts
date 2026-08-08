@@ -1,10 +1,9 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
 import type { LevelConfig, LevelRecord } from '@/types/level'
-import level1 from '@/assets/levels/level1.json'
-import level2 from '@/assets/levels/level2.json'
+import { LevelLoader } from '@/utils/levelLoader'
 
-const allLevels: LevelConfig[] = [level1 as LevelConfig, level2 as LevelConfig]
+const allLevels: LevelConfig[] = LevelLoader.loadAll()
 
 export const useGameStore = defineStore('game', () => {
   const playerHp = ref(100)

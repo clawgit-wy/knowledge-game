@@ -1,0 +1,29 @@
+{
+  "question": {
+    "title": "知识封印 B：对顶角相等",
+    "stem": "两条直线相交于点 O，已知 ∠1 = 60°，求对顶角 ∠2 的度数以解封此门。",
+    "standardAnswer": "60"
+  },
+  "ggbConfig": {
+    "useGgb": true,
+    "initCommands": [
+      "O = (0, 0)",
+      "A = (-4, 2)",
+      "B = (4, -2)",
+      "l1 = Line(A, B)",
+      "C = (-3, -2)",
+      "D = (3, 2)",
+      "l2 = Line(C, D)",
+      "SetLabelVisible(O, true)",
+      "SetLabelVisible(A, true)",
+      "SetLabelVisible(B, true)",
+      "SetLabelVisible(C, true)",
+      "SetLabelVisible(D, true)"
+    ],
+    "winCondition": {
+      "ggbTargetVar": "alpha",
+      "expectedValue": 60,
+      "tolerance": 1
+    }
+  }
+}

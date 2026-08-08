@@ -1,0 +1,31 @@
+{
+  "question": {
+    "title": "知识封印 A：拐点角度破解",
+    "stem": "如图，AM ∥ BN，∠ACB = 90°，∠MAC = 35°。请拖动 C 点观察角度变化，求 ∠CBN 的度数以解封此门。",
+    "standardAnswer": "55"
+  },
+  "ggbConfig": {
+    "useGgb": true,
+    "initCommands": [
+      "A = (-4, 2)",
+      "M = (4, 2)",
+      "AM = Line(A, M)",
+      "B = (-4, -2)",
+      "N = (4, -2)",
+      "BN = Line(B, N)",
+      "C = (-1, 0)",
+      "s1 = Segment(A, C)",
+      "s2 = Segment(B, C)",
+      "SetLabelVisible(A, true)",
+      "SetLabelVisible(B, true)",
+      "SetLabelVisible(C, true)",
+      "SetLabelVisible(M, true)",
+      "SetLabelVisible(N, true)"
+    ],
+    "winCondition": {
+      "ggbTargetVar": "alpha",
+      "expectedValue": 55,
+      "tolerance": 1
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "show_angles",
+  "name": "灵感卡：显示所有内角",
+  "costEnergy": 1,
+  "ggbCommands": [
+    "angA = Angle(B, A, C)",
+    "angB = Angle(A, B, C)",
+    "angC = Angle(B, C, A)",
+    "SetColor(angA, 6, 182, 212)",
+    "SetColor(angB, 139, 92, 246)",
+    "SetColor(angC, 249, 115, 22)"
+  ]
+}

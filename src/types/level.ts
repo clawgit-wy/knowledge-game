@@ -45,12 +45,16 @@ export interface MazeNode {
   nodeType: 'knowledge_gate' | 'chest' | 'boss'
   /** 门唯一标识（gate/boss 类型使用） */
   gateId?: string
-  /** 题目信息 */
+  /** 题目信息（由 LevelLoader 从 questionRef 加载） */
   question?: Question
-  /** GeoGebra 配置 */
+  /** GeoGebra 配置（由 LevelLoader 从 questionRef 加载） */
   ggbConfig?: GgbConfig
-  /** 可用技能卡列表 */
+  /** 可用技能卡列表（由 LevelLoader 从 skillRefs 加载） */
   skills?: Skill[]
+  /** 题目文件引用（index.json 中使用，不加 .json 后缀） */
+  questionRef?: string
+  /** 技能文件引用列表（index.json 中使用，不加 .json 后缀） */
+  skillRefs?: string[]
   /** 奖励 */
   reward?: {
     /** 灵感点奖励 */

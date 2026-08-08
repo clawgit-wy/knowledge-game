@@ -1,0 +1,11 @@
+{
+  "id": "show_corresponding_angles",
+  "name": "灵感卡：标注同位角",
+  "costEnergy": 1,
+  "ggbCommands": [
+    "a1 = Angle(F, E, (2, 2))",
+    "a2 = Angle((2, -2), F, E)",
+    "SetColor(a1, 139, 92, 246)",
+    "SetColor(a2, 250, 204, 21)"
+  ]
+}

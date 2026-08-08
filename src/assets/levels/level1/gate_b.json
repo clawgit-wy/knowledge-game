@@ -1,0 +1,24 @@
+{
+  "question": {
+    "title": "知识封印 B：三角形内角和",
+    "stem": "在△ABC中，已知 ∠A = 50°，∠B = 60°，请拖动顶点观察三角形变化，求 ∠C 的度数以解封此门。",
+    "standardAnswer": "70"
+  },
+  "ggbConfig": {
+    "useGgb": true,
+    "initCommands": [
+      "A = (0, 3)",
+      "B = (-3, -1)",
+      "C = (3, -1)",
+      "poly1 = Polygon(A, B, C)",
+      "SetLabelVisible(A, true)",
+      "SetLabelVisible(B, true)",
+      "SetLabelVisible(C, true)"
+    ],
+    "winCondition": {
+      "ggbTargetVar": "alpha",
+      "expectedValue": 70,
+      "tolerance": 1
+    }
+  }
+}

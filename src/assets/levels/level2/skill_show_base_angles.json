@@ -1,0 +1,11 @@
+{
+  "id": "show_base_angles",
+  "name": "灵感卡：显示底角",
+  "costEnergy": 1,
+  "ggbCommands": [
+    "angB = Angle(A, B, C)",
+    "angC = Angle(A, C, B)",
+    "SetColor(angB, 6, 182, 212)",
+    "SetColor(angC, 139, 92, 246)"
+  ]
+}

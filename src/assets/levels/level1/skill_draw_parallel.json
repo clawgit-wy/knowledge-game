@@ -1,0 +1,11 @@
+{
+  "id": "draw_parallel",
+  "name": "灵感卡：画平行辅助线",
+  "costEnergy": 1,
+  "ggbCommands": [
+    "P = C + (4, 0)",
+    "CP = Ray(C, P)",
+    "SetLineStyle(CP, 2)",
+    "SetColor(CP, 139, 92, 246)"
+  ]
+}

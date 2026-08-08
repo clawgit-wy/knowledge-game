@@ -1,0 +1,31 @@
+{
+  "question": {
+    "title": "BOSS 战：平行线综合压轴",
+    "stem": "如图，l₁ ∥ l₂，一条截线与两平行线相交。已知 ∠1 = 110°，求同旁内角 ∠2 的度数。输入正确答案以通关！",
+    "standardAnswer": "70"
+  },
+  "ggbConfig": {
+    "useGgb": true,
+    "initCommands": [
+      "l1 = Line((-4, 2), (4, 2))",
+      "l2 = Line((-4, -2), (4, -2))",
+      "E = (-2, 2)",
+      "F = (-2, -2)",
+      "t = Line(E, F)",
+      "G = (2, 2)",
+      "H = (2, -2)",
+      "SetLabelVisible(E, true)",
+      "SetLabelVisible(F, true)",
+      "SetLabelVisible(G, true)",
+      "SetLabelVisible(H, true)",
+      "SetColor(l1, 6, 182, 212)",
+      "SetColor(l2, 6, 182, 212)",
+      "SetColor(t, 249, 115, 22)"
+    ],
+    "winCondition": {
+      "ggbTargetVar": "alpha",
+      "expectedValue": 70,
+      "tolerance": 1
+    }
+  }
+}
