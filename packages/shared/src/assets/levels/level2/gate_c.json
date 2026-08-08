@@ -1,0 +1,27 @@
+{
+  "question": {
+    "title": "知识封印 C：同位角相等",
+    "stem": "l₁ ∥ l₂，截线与两平行线相交，已知 ∠1 = 75°，求同位角 ∠2 的度数以解封此门。",
+    "standardAnswer": "75"
+  },
+  "ggbConfig": {
+    "useGgb": true,
+    "initCommands": [
+      "l1 = Line((-4, 2), (4, 2))",
+      "l2 = Line((-4, -2), (4, -2))",
+      "E = (-2, 2)",
+      "F = (-2, -2)",
+      "t = Line(E, F)",
+      "SetLabelVisible(E, true)",
+      "SetLabelVisible(F, true)",
+      "SetColor(l1, 6, 182, 212)",
+      "SetColor(l2, 6, 182, 212)",
+      "SetColor(t, 249, 115, 22)"
+    ],
+    "winCondition": {
+      "ggbTargetVar": "alpha",
+      "expectedValue": 75,
+      "tolerance": 1
+    }
+  }
+}

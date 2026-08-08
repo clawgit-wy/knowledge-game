@@ -23,3 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 .vite
+
+# Server - 密钥与依赖
+packages/server/.env
+packages/server/node_modules
+packages/server/dist
+packages/*/dist
+release/

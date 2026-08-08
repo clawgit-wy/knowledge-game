@@ -1,0 +1,11 @@
+{
+  "id": "mark_vertical_angles",
+  "name": "灵感卡：标注对顶角",
+  "costEnergy": 1,
+  "ggbCommands": [
+    "a1 = Angle(A, O, C)",
+    "a2 = Angle(B, O, D)",
+    "SetColor(a1, 6, 182, 212)",
+    "SetColor(a2, 249, 115, 22)"
+  ]
+}

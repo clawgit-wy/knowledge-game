@@ -1,0 +1,57 @@
+{
+  "levelId": "GEO-102",
+  "chapter": 2,
+  "chapterTitle": "几何神殿：角度秘境",
+  "mazeDimension": { "width": 11, "height": 11 },
+  "mazeGrid": [
+    [1,1,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,0,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,0,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,0,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,0,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,1,1]
+  ],
+  "startCoord": [1, 1],
+  "exitCoord": [9, 9],
+  "mazeNodes": [
+    {
+      "gridCoord": [4, 1],
+      "nodeType": "knowledge_gate",
+      "gateId": "Gate_A",
+      "questionRef": "gate_a",
+      "skillRefs": ["skill_show_base_angles"]
+    },
+    {
+      "gridCoord": [6, 3],
+      "nodeType": "knowledge_gate",
+      "gateId": "Gate_B",
+      "questionRef": "gate_b",
+      "skillRefs": ["skill_mark_vertical_angles"]
+    },
+    {
+      "gridCoord": [4, 5],
+      "nodeType": "knowledge_gate",
+      "gateId": "Gate_C",
+      "questionRef": "gate_c",
+      "skillRefs": ["skill_show_corresponding_angles"]
+    },
+    {
+      "gridCoord": [6, 7],
+      "nodeType": "chest",
+      "gateId": "Chest_B",
+      "reward": { "energy": 2 }
+    },
+    {
+      "gridCoord": [9, 9],
+      "nodeType": "boss",
+      "gateId": "Boss_2",
+      "questionRef": "boss",
+      "skillRefs": ["skill_show_all_angles_boss"]
+    }
+  ]
+}

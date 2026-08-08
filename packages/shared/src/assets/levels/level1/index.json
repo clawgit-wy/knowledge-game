@@ -1,0 +1,48 @@
+{
+  "levelId": "GEO-101",
+  "chapter": 1,
+  "chapterTitle": "几何初探：平行折光走廊",
+  "mazeDimension": { "width": 11, "height": 9 },
+  "mazeGrid": [
+    [1,1,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,0,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,0,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,0,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,1,1]
+  ],
+  "startCoord": [1, 1],
+  "exitCoord": [1, 7],
+  "mazeNodes": [
+    {
+      "gridCoord": [5, 1],
+      "nodeType": "knowledge_gate",
+      "gateId": "Gate_A",
+      "questionRef": "gate_a",
+      "skillRefs": ["skill_draw_parallel"]
+    },
+    {
+      "gridCoord": [5, 3],
+      "nodeType": "knowledge_gate",
+      "gateId": "Gate_B",
+      "questionRef": "gate_b",
+      "skillRefs": ["skill_show_angles"]
+    },
+    {
+      "gridCoord": [5, 5],
+      "nodeType": "chest",
+      "gateId": "Chest_A",
+      "reward": { "energy": 2 }
+    },
+    {
+      "gridCoord": [1, 7],
+      "nodeType": "boss",
+      "gateId": "Boss_1",
+      "questionRef": "boss",
+      "skillRefs": ["skill_transversal_angles"]
+    }
+  ]
+}

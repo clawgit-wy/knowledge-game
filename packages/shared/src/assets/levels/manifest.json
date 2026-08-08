@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "levels": [
+    {
+      "levelId": "GEO-101",
+      "folder": "level1",
+      "chapter": 1,
+      "chapterTitle": "几何初探：平行折光走廊"
+    },
+    {
+      "levelId": "GEO-102",
+      "folder": "level2",
+      "chapter": 2,
+      "chapterTitle": "几何神殿：角度秘境"
+    }
+  ]
+}

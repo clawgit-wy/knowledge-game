@@ -1,0 +1,24 @@
+{
+  "question": {
+    "title": "知识封印 A：等腰三角形底角",
+    "stem": "等腰三角形 ABC 中，AB = AC，顶角 ∠A = 40°。请拖动 B、C 点观察变化，求底角 ∠B 的度数以解封此门。",
+    "standardAnswer": "70"
+  },
+  "ggbConfig": {
+    "useGgb": true,
+    "initCommands": [
+      "A = (0, 3)",
+      "B = (-2.5, -1)",
+      "C = (2.5, -1)",
+      "poly1 = Polygon(A, B, C)",
+      "SetLabelVisible(A, true)",
+      "SetLabelVisible(B, true)",
+      "SetLabelVisible(C, true)"
+    ],
+    "winCondition": {
+      "ggbTargetVar": "alpha",
+      "expectedValue": 70,
+      "tolerance": 1
+    }
+  }
+}

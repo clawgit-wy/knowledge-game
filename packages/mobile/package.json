@@ -1,0 +1,31 @@
+{
+  "name": "@knowledge-game/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "check": "vue-tsc -b"
+  },
+  "dependencies": {
+    "@knowledge-game/shared": "workspace:*",
+    "clsx": "^2.1.1",
+    "lucide-vue-next": "^0.511.0",
+    "pinia": "^2.1.7",
+    "tailwind-merge": "^3.3.0",
+    "vue": "^3.4.15",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@vitejs/plugin-vue": "^5.0.3",
+    "@vue/tsconfig": "^0.7.0",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.35",
+    "tailwindcss": "^3.4.1",
+    "typescript": "~5.3.3",
+    "vite": "^5.0.12",
+    "vue-tsc": "^1.8.27"
+  }
+}
