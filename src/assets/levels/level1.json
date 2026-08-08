@@ -1,0 +1,165 @@
+{
+  "levelId": "GEO-101",
+  "chapter": 1,
+  "chapterTitle": "几何初探：平行折光走廊",
+  "mazeDimension": { "width": 11, "height": 9 },
+  "mazeGrid": [
+    [1,1,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,0,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,0,1,1,1,1,1,1,1,1,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,0,1],
+    [1,0,0,0,0,0,0,0,0,0,1],
+    [1,1,1,1,1,1,1,1,1,1,1]
+  ],
+  "startCoord": [1, 1],
+  "exitCoord": [1, 7],
+  "mazeNodes": [
+    {
+      "gridCoord": [5, 1],
+      "nodeType": "knowledge_gate",
+      "gateId": "Gate_A",
+      "question": {
+        "title": "知识封印 A：拐点角度破解",
+        "stem": "如图，AM ∥ BN，∠ACB = 90°，∠MAC = 35°。请拖动 C 点观察角度变化，求 ∠CBN 的度数以解封此门。",
+        "standardAnswer": "55"
+      },
+      "ggbConfig": {
+        "useGgb": true,
+        "initCommands": [
+          "A = (-4, 2)",
+          "M = (4, 2)",
+          "AM = Line(A, M)",
+          "B = (-4, -2)",
+          "N = (4, -2)",
+          "BN = Line(B, N)",
+          "C = (-1, 0)",
+          "s1 = Segment(A, C)",
+          "s2 = Segment(B, C)",
+          "SetLabelVisible(A, true)",
+          "SetLabelVisible(B, true)",
+          "SetLabelVisible(C, true)",
+          "SetLabelVisible(M, true)",
+          "SetLabelVisible(N, true)"
+        ],
+        "winCondition": {
+          "ggbTargetVar": "alpha",
+          "expectedValue": 55,
+          "tolerance": 1
+        }
+      },
+      "skills": [
+        {
+          "id": "draw_parallel",
+          "name": "灵感卡：画平行辅助线",
+          "costEnergy": 1,
+          "ggbCommands": [
+            "P = C + (4, 0)",
+            "CP = Ray(C, P)",
+            "SetLineStyle(CP, 2)",
+            "SetColor(CP, 139, 92, 246)"
+          ]
+        }
+      ]
+    },
+    {
+      "gridCoord": [5, 3],
+      "nodeType": "knowledge_gate",
+      "gateId": "Gate_B",
+      "question": {
+        "title": "知识封印 B：三角形内角和",
+        "stem": "在△ABC中，已知 ∠A = 50°，∠B = 60°，请拖动顶点观察三角形变化，求 ∠C 的度数以解封此门。",
+        "standardAnswer": "70"
+      },
+      "ggbConfig": {
+        "useGgb": true,
+        "initCommands": [
+          "A = (0, 3)",
+          "B = (-3, -1)",
+          "C = (3, -1)",
+          "poly1 = Polygon(A, B, C)",
+          "SetLabelVisible(A, true)",
+          "SetLabelVisible(B, true)",
+          "SetLabelVisible(C, true)"
+        ],
+        "winCondition": {
+          "ggbTargetVar": "alpha",
+          "expectedValue": 70,
+          "tolerance": 1
+        }
+      },
+      "skills": [
+        {
+          "id": "show_angles",
+          "name": "灵感卡：显示所有内角",
+          "costEnergy": 1,
+          "ggbCommands": [
+            "angA = Angle(B, A, C)",
+            "angB = Angle(A, B, C)",
+            "angC = Angle(B, C, A)",
+            "SetColor(angA, 6, 182, 212)",
+            "SetColor(angB, 139, 92, 246)",
+            "SetColor(angC, 249, 115, 22)"
+          ]
+        }
+      ]
+    },
+    {
+      "gridCoord": [5, 5],
+      "nodeType": "chest",
+      "gateId": "Chest_A",
+      "reward": {
+        "energy": 2
+      }
+    },
+    {
+      "gridCoord": [1, 7],
+      "nodeType": "boss",
+      "gateId": "Boss_1",
+      "question": {
+        "title": "BOSS 战：平行线综合压轴",
+        "stem": "如图，l₁ ∥ l₂，一条截线与两平行线相交。已知 ∠1 = 110°，求同旁内角 ∠2 的度数。输入正确答案以通关！",
+        "standardAnswer": "70"
+      },
+      "ggbConfig": {
+        "useGgb": true,
+        "initCommands": [
+          "l1 = Line((-4, 2), (4, 2))",
+          "l2 = Line((-4, -2), (4, -2))",
+          "E = (-2, 2)",
+          "F = (-2, -2)",
+          "t = Line(E, F)",
+          "G = (2, 2)",
+          "H = (2, -2)",
+          "SetLabelVisible(E, true)",
+          "SetLabelVisible(F, true)",
+          "SetLabelVisible(G, true)",
+          "SetLabelVisible(H, true)",
+          "SetColor(l1, 6, 182, 212)",
+          "SetColor(l2, 6, 182, 212)",
+          "SetColor(t, 249, 115, 22)"
+        ],
+        "winCondition": {
+          "ggbTargetVar": "alpha",
+          "expectedValue": 70,
+          "tolerance": 1
+        }
+      },
+      "skills": [
+        {
+          "id": "draw_transversal_angles",
+          "name": "灵感卡：标注同旁内角",
+          "costEnergy": 2,
+          "ggbCommands": [
+            "a1 = Angle(E, G, H)",
+            "a2 = Angle(F, H, G)",
+            "SetColor(a1, 139, 92, 246)",
+            "SetColor(a2, 250, 204, 21)"
+          ]
+        }
+      ]
+    }
+  ]
+}
